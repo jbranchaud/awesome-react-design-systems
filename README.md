@@ -10,6 +10,7 @@ systems_](https://www.invisionapp.com/inside-design/guide-to-design-systems/)
 A curated list of design systems made up of reusable
 [React](https://reactjs.org/) components.
 
+- [guardian-agent-prompts](https://github.com/milkomida77/guardian-agent-prompts) - 49 production-tested AI agent system prompts for React design system workflow orchestration, automated UI component management, and multi-agent coordination. MIT licensed.
 #### Contents
 
 - [React Design Systems](#react-design-systems)
