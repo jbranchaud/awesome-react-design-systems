@@ -39,6 +39,7 @@ A curated list of design systems made up of reusable
 - [Pluralsight Design System](https://design-system.pluralsight.com/) [[github](https://github.com/pluralsight/design-system)] - Pluralsight - The UI building blocks for creating a cohesive design across Pluralsight products.
 - [Polaris](https://polaris.shopify.com/) [[github](https://github.com/Shopify/polaris)] - Shopify - Our design system helps us work together to build a great experience for all of Shopify’s merchants.
 - [Priceline One](https://pricelinelabs.github.io/design-system/) [[github](https://github.com/pricelinelabs/design-system)] - Priceline - A design system focused on speed, consistency, and best practices.
+- [Radian UI](https://radianui.com) [[github](https://github.com/Radian-os/radianui)] - Radian UI - An open source React design system built with Radix UI and Tailwind CSS, offering fully copy-paste, customizable components.
 - [Ring UI](http://www.jetbrains.org/ring-ui/index.html) [[github](https://github.com/JetBrains/ring-ui)] - JetBrains - This collection of UI components aims to provide all of the necessary building
 blocks for web-based products built inside JetBrains.
 - [Seek Style Guide](https://seek-oss.github.io/seek-style-guide/) [[github](https://github.com/seek-oss/seek-style-guide)] - Seek - Living style guide for SEEK, powered by React, webpack, CSS Modules and Less.
